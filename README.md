@@ -22,6 +22,6 @@ CSS3 – Styling, layout, and animations
 JavaScript – Interactive functionality
 
 🔗 The project is live!  
-👉 **[View Live Demo](https://chatais.netlify.app/)**
+👉 **[View Live Demo](https://pizzarioo.netlify.app/)**
 
 ![Alt Image](https://github.com/omkarm578/pizzawebsite/blob/d6bfbdabf3ddc1682ef8505bae06ff13a9616a55/Screenshot%202025-07-16%20214640.png)
